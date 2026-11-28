@@ -1,21 +1,32 @@
 from itertools import combinations
 class Solution:
     def letterCombinations(self, digits: str) -> list[str]:
-        letters=[
-            "","","abc",
-            "def","ghi","jkl",
-            "mno","pqrs","tuv",
-            "wxyz"
-        ]
+        letters={
+            "2":"abc",
+            "3":"def",
+            "4":"ghi",
+            "5":"jkl",
+            "6":"mno",
+            "7":"pqrs",
+            "8":"tuv",
+            "9":"wxyz"
+        }
 
-        result=[""]
+        path=""
+        result=[]
 
-        for i in digits:
-            temp=[]
-            for j in result:
-                for ch in letters[int(i)]:
-                    temp.append(j+ch)
+        def paths(index):
+            nonlocal path
+            if index==len(digits):
+                result.append(path)
+                return
 
-            result=temp
+            res=letters[digits[index]]
 
+            for ch in res:
+                path+=ch
+                paths(index+1)
+                path=path[:-1]
+
+        paths(0)
         return result
