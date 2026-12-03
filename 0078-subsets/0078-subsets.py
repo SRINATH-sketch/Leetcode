@@ -7,9 +7,6 @@ class Solution:
             if(index==len(nums)):
                 arr1.append(arr[:])
                 return
-            
-            if(index==len(nums)):
-                return
 
             arr.append(nums[index])
             path(index+1)
