@@ -3,9 +3,9 @@ class Solution:
         result=[[]]
         for i in range(len(nums)):
             temp=[]
-            for i in result:
+            for arr in result:
                 for j in nums:
-                    if(j not in i):
-                        temp.append(i+[j])
+                    if(j not in arr):
+                        temp.append(arr+[j])
             result=temp
         return result
