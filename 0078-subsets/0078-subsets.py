@@ -1,20 +1,9 @@
 class Solution:
     def subsets(self, nums: List[int]) -> List[List[int]]:
-        def path(index):
-            if(index>len(nums)):
-                return
-            
-            if(index==len(nums)):
-                arr1.append(arr[:])
-                return
-
-            arr.append(nums[index])
-            path(index+1)
-
-            arr.pop()
-            path(index+1)
-
-        arr=[]
-        arr1=[]
-        path(0)
-        return arr1
+        result=[[]]
+        for i in nums:
+            temp=[]
+            for j in result:
+                temp.append(j+[i])
+            result.extend(temp)
+        return result
