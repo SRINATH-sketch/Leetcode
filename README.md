@@ -154,6 +154,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0022-generate-parentheses](https://github.com/SRINATH-sketch/Leetcode/tree/master/0022-generate-parentheses) |
 | [0070-climbing-stairs](https://github.com/SRINATH-sketch/Leetcode/tree/master/0070-climbing-stairs) |
 | [0119-pascals-triangle-ii](https://github.com/SRINATH-sketch/Leetcode/tree/master/0119-pascals-triangle-ii) |
+| [0131-palindrome-partitioning](https://github.com/SRINATH-sketch/Leetcode/tree/master/0131-palindrome-partitioning) |
 | [0139-word-break](https://github.com/SRINATH-sketch/Leetcode/tree/master/0139-word-break) |
 | [0152-maximum-product-subarray](https://github.com/SRINATH-sketch/Leetcode/tree/master/0152-maximum-product-subarray) |
 | [0542-01-matrix](https://github.com/SRINATH-sketch/Leetcode/tree/master/0542-01-matrix) |
@@ -209,6 +210,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0017-letter-combinations-of-a-phone-number](https://github.com/SRINATH-sketch/Leetcode/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0022-generate-parentheses](https://github.com/SRINATH-sketch/Leetcode/tree/master/0022-generate-parentheses) |
 | [0079-word-search](https://github.com/SRINATH-sketch/Leetcode/tree/master/0079-word-search) |
+| [0131-palindrome-partitioning](https://github.com/SRINATH-sketch/Leetcode/tree/master/0131-palindrome-partitioning) |
 | [0139-word-break](https://github.com/SRINATH-sketch/Leetcode/tree/master/0139-word-break) |
 | [0187-repeated-dna-sequences](https://github.com/SRINATH-sketch/Leetcode/tree/master/0187-repeated-dna-sequences) |
 | [0424-longest-repeating-character-replacement](https://github.com/SRINATH-sketch/Leetcode/tree/master/0424-longest-repeating-character-replacement) |
@@ -273,6 +275,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0078-subsets](https://github.com/SRINATH-sketch/Leetcode/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/SRINATH-sketch/Leetcode/tree/master/0079-word-search) |
 | [0090-subsets-ii](https://github.com/SRINATH-sketch/Leetcode/tree/master/0090-subsets-ii) |
+| [0131-palindrome-partitioning](https://github.com/SRINATH-sketch/Leetcode/tree/master/0131-palindrome-partitioning) |
 | [0216-combination-sum-iii](https://github.com/SRINATH-sketch/Leetcode/tree/master/0216-combination-sum-iii) |
 | [0401-binary-watch](https://github.com/SRINATH-sketch/Leetcode/tree/master/0401-binary-watch) |
 | [0784-letter-case-permutation](https://github.com/SRINATH-sketch/Leetcode/tree/master/0784-letter-case-permutation) |
