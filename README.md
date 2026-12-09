@@ -123,6 +123,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/SRINATH-sketch/Leetcode/tree/master/0013-roman-to-integer) |
 | [0048-rotate-image](https://github.com/SRINATH-sketch/Leetcode/tree/master/0048-rotate-image) |
 | [0050-powx-n](https://github.com/SRINATH-sketch/Leetcode/tree/master/0050-powx-n) |
+| [0062-unique-paths](https://github.com/SRINATH-sketch/Leetcode/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/SRINATH-sketch/Leetcode/tree/master/0070-climbing-stairs) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/SRINATH-sketch/Leetcode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0202-happy-number](https://github.com/SRINATH-sketch/Leetcode/tree/master/0202-happy-number) |
@@ -154,6 +155,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/SRINATH-sketch/Leetcode/tree/master/0022-generate-parentheses) |
+| [0062-unique-paths](https://github.com/SRINATH-sketch/Leetcode/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/SRINATH-sketch/Leetcode/tree/master/0070-climbing-stairs) |
 | [0119-pascals-triangle-ii](https://github.com/SRINATH-sketch/Leetcode/tree/master/0119-pascals-triangle-ii) |
 | [0131-palindrome-partitioning](https://github.com/SRINATH-sketch/Leetcode/tree/master/0131-palindrome-partitioning) |
@@ -752,6 +754,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Combinatorics
 |  |
 | ------- |
+| [0062-unique-paths](https://github.com/SRINATH-sketch/Leetcode/tree/master/0062-unique-paths) |
 | [1201-ugly-number-iii](https://github.com/SRINATH-sketch/Leetcode/tree/master/1201-ugly-number-iii) |
 ## Least Common Multiple
 |  |
