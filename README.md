@@ -92,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/SRINATH-sketch/Leetcode/tree/master/2037-minimum-number-of-moves-to-seat-everyone) |
 | [2057-smallest-index-with-equal-value](https://github.com/SRINATH-sketch/Leetcode/tree/master/2057-smallest-index-with-equal-value) |
 | [2059-minimum-operations-to-convert-number](https://github.com/SRINATH-sketch/Leetcode/tree/master/2059-minimum-operations-to-convert-number) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/SRINATH-sketch/Leetcode/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2097-valid-arrangement-of-pairs](https://github.com/SRINATH-sketch/Leetcode/tree/master/2097-valid-arrangement-of-pairs) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/SRINATH-sketch/Leetcode/tree/master/2215-find-the-difference-of-two-arrays) |
 | [2256-minimum-average-difference](https://github.com/SRINATH-sketch/Leetcode/tree/master/2256-minimum-average-difference) |
@@ -171,6 +172,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0931-minimum-falling-path-sum](https://github.com/SRINATH-sketch/Leetcode/tree/master/0931-minimum-falling-path-sum) |
 | [1162-as-far-from-land-as-possible](https://github.com/SRINATH-sketch/Leetcode/tree/master/1162-as-far-from-land-as-possible) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/SRINATH-sketch/Leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/SRINATH-sketch/Leetcode/tree/master/2088-count-fertile-pyramids-in-a-land) |
 ## Memoization
 |  |
 | ------- |
@@ -328,6 +330,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1380-lucky-numbers-in-a-matrix](https://github.com/SRINATH-sketch/Leetcode/tree/master/1380-lucky-numbers-in-a-matrix) |
 | [1572-matrix-diagonal-sum](https://github.com/SRINATH-sketch/Leetcode/tree/master/1572-matrix-diagonal-sum) |
 | [1926-nearest-exit-from-entrance-in-maze](https://github.com/SRINATH-sketch/Leetcode/tree/master/1926-nearest-exit-from-entrance-in-maze) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/SRINATH-sketch/Leetcode/tree/master/2088-count-fertile-pyramids-in-a-land) |
 ## Two Pointers
 |  |
 | ------- |
