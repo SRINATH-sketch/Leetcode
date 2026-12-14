@@ -1,5 +1,8 @@
 class Solution:
     def findSpecialInteger(self, arr: list[int]) -> int:
-        for i in set(arr):
-            if(arr.count(i)>len(arr)/4):
+        freq={}
+        n=len(arr)/4
+        for i in arr:
+            freq[i]=freq.get(i,0)+1
+            if(freq[i]>n):
                 return i
