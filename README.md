@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0046-permutations](https://github.com/SRINATH-sketch/Leetcode/tree/master/0046-permutations) |
 | [0048-rotate-image](https://github.com/SRINATH-sketch/Leetcode/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/SRINATH-sketch/Leetcode/tree/master/0054-spiral-matrix) |
+| [0059-spiral-matrix-ii](https://github.com/SRINATH-sketch/Leetcode/tree/master/0059-spiral-matrix-ii) |
 | [0074-search-a-2d-matrix](https://github.com/SRINATH-sketch/Leetcode/tree/master/0074-search-a-2d-matrix) |
 | [0078-subsets](https://github.com/SRINATH-sketch/Leetcode/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/SRINATH-sketch/Leetcode/tree/master/0079-word-search) |
@@ -319,6 +320,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0048-rotate-image](https://github.com/SRINATH-sketch/Leetcode/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/SRINATH-sketch/Leetcode/tree/master/0054-spiral-matrix) |
+| [0059-spiral-matrix-ii](https://github.com/SRINATH-sketch/Leetcode/tree/master/0059-spiral-matrix-ii) |
 | [0074-search-a-2d-matrix](https://github.com/SRINATH-sketch/Leetcode/tree/master/0074-search-a-2d-matrix) |
 | [0079-word-search](https://github.com/SRINATH-sketch/Leetcode/tree/master/0079-word-search) |
 | [0130-surrounded-regions](https://github.com/SRINATH-sketch/Leetcode/tree/master/0130-surrounded-regions) |
@@ -387,6 +389,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/SRINATH-sketch/Leetcode/tree/master/0054-spiral-matrix) |
+| [0059-spiral-matrix-ii](https://github.com/SRINATH-sketch/Leetcode/tree/master/0059-spiral-matrix-ii) |
 | [0735-asteroid-collision](https://github.com/SRINATH-sketch/Leetcode/tree/master/0735-asteroid-collision) |
 | [1441-build-an-array-with-stack-operations](https://github.com/SRINATH-sketch/Leetcode/tree/master/1441-build-an-array-with-stack-operations) |
 | [1603-design-parking-system](https://github.com/SRINATH-sketch/Leetcode/tree/master/1603-design-parking-system) |
