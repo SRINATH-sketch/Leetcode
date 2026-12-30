@@ -98,6 +98,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/SRINATH-sketch/Leetcode/tree/master/2006-count-number-of-pairs-with-absolute-difference-k) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/SRINATH-sketch/Leetcode/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/SRINATH-sketch/Leetcode/tree/master/2037-minimum-number-of-moves-to-seat-everyone) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/SRINATH-sketch/Leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2057-smallest-index-with-equal-value](https://github.com/SRINATH-sketch/Leetcode/tree/master/2057-smallest-index-with-equal-value) |
 | [2059-minimum-operations-to-convert-number](https://github.com/SRINATH-sketch/Leetcode/tree/master/2059-minimum-operations-to-convert-number) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/SRINATH-sketch/Leetcode/tree/master/2088-count-fertile-pyramids-in-a-land) |
@@ -238,6 +239,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1512-number-of-good-pairs](https://github.com/SRINATH-sketch/Leetcode/tree/master/1512-number-of-good-pairs) |
 | [1684-count-the-number-of-consistent-strings](https://github.com/SRINATH-sketch/Leetcode/tree/master/1684-count-the-number-of-consistent-strings) |
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/SRINATH-sketch/Leetcode/tree/master/2006-count-number-of-pairs-with-absolute-difference-k) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/SRINATH-sketch/Leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/SRINATH-sketch/Leetcode/tree/master/2215-find-the-difference-of-two-arrays) |
 | [2262-total-appeal-of-a-string](https://github.com/SRINATH-sketch/Leetcode/tree/master/2262-total-appeal-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/SRINATH-sketch/Leetcode/tree/master/2295-replace-elements-in-an-array) |
@@ -283,6 +285,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/SRINATH-sketch/Leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2000-reverse-prefix-of-word](https://github.com/SRINATH-sketch/Leetcode/tree/master/2000-reverse-prefix-of-word) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/SRINATH-sketch/Leetcode/tree/master/2011-final-value-of-variable-after-performing-operations) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/SRINATH-sketch/Leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/SRINATH-sketch/Leetcode/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/SRINATH-sketch/Leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2262-total-appeal-of-a-string](https://github.com/SRINATH-sketch/Leetcode/tree/master/2262-total-appeal-of-a-string) |
@@ -671,6 +674,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1603-design-parking-system](https://github.com/SRINATH-sketch/Leetcode/tree/master/1603-design-parking-system) |
 | [1684-count-the-number-of-consistent-strings](https://github.com/SRINATH-sketch/Leetcode/tree/master/1684-count-the-number-of-consistent-strings) |
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/SRINATH-sketch/Leetcode/tree/master/2006-count-number-of-pairs-with-absolute-difference-k) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/SRINATH-sketch/Leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/SRINATH-sketch/Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Queue
 |  |
